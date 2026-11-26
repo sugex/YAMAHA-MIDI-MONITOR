@@ -1,0 +1,68 @@
+intro 1
+F0 43 7E 00 0A 00 F7
+F0 43 7E 00 00 7F F7
+
+intro 2
+F0 43 7E 00 0A 00 F7
+F0 43 7E 00 01 7F F7
+
+intro 3
+F0 43 7E 00 01 00 F7
+F0 43 7E 00 02 7F F7
+
+main a
+F0 43 7E 00 09 00 F7
+F0 43 7E 00 08 7F F7
+fill in aa
+F0 43 7E 00 08 00 F7
+F0 43 7E 00 10 7F F7
+
+main b
+F0 43 7E 00 11 00 F7
+F0 43 7E 00 09 7F F7
+fill in bb
+F0 43 7E 00 09 00 F7
+F0 43 7E 00 11 7F F7
+
+main c
+F0 43 7E 00 12 00 F7
+F0 43 7E 00 0A 7F F7
+fill in cc
+F0 43 7E 00 0A 00 F7
+F0 43 7E 00 12 7F F7
+
+
+main d
+F0 43 7E 00 12 00 F7
+F0 43 7E 00 0B 7F F7
+fill in dd
+F0 43 7E 00 0B 00 F7
+F0 43 7E 00 13 7F F7
+
+break / fill in ba
+F0 43 7E 00 13 00 F7
+F0 43 7E 00 18 7F F7
+
+ending 1
+F0 43 7E 00 0B 00 F7
+F0 43 7E 00 20 7F F7
+ending 2
+F0 43 7E 00 20 00 F7
+F0 43 7E 00 21 7F F7
+ending 3
+F0 43 7E 00 21 00 F7
+F0 43 7E 00 22 7F F7
+
+voice mode
+
+BANK MSB    : 63
+BANK LSB    : 0
+PROG CHANGE : 0
+BANK TOTAL  : 8064
+
+dram mode
+
+BANK MSB    : 62
+BANK LSB    : 0
+PROG CHANGE : 0
+BANK TOTAL  : 7936
